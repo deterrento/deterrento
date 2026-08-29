@@ -61,6 +61,7 @@
 [j2me2](https://archive.org/download/1000_J2ME_Games_Pack)
 [bios](https://archive.org/download/RetroarchSystemFiles/Retroarch-System/)
 [acd32](https://archive.org/download/AMIGACD32CHD-Arquivista)
+[ps1chdusa](https://archive.org/download/chd_psx/CHD-PSX-USA/)
 [ps2chd](https://archive.org/details/ps2-redump-usa-chd-part-A)
 [segacdchd+](https://archive.org/download/SEGACD_CHD_PLUS)
 [saturnchd](https://archive.org/download/chd_saturn/CHD-Saturn/USA/)
