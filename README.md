@@ -60,6 +60,7 @@
 [j2me](https://archive.org/details/j2me-hipnosis)
 [j2me2](https://archive.org/download/1000_J2ME_Games_Pack)
 [bios](https://archive.org/download/RetroarchSystemFiles/Retroarch-System/)
+[3DO](https://archive.org/download/chd_3do/CHD-3DO/)
 [amigacd32](https://archive.org/download/AMIGACD32CHD-Arquivista)
 [turbografxcd](https://archive.org/download/pcecd-chd-zstd-redump/pcecd-chd-zstd/)
 [ps1chdusa](https://archive.org/download/chd_psx/CHD-PSX-USA/)
