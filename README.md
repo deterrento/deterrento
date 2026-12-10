@@ -87,6 +87,7 @@
 [emuwiki](https://emulation.gametechwiki.com/index.php/Main_Page)
 [bigpemu](https://www.richwhitehouse.com/jaguar/index.php)
 [4do](https://www.3dum.net/wiki/4do-compatibility-list.htm)
+[rpcs3](https://rpcs3.net/compatibility)
 [shadps4](https://shadps4.net/compatibility/)
 [xemu](https://forums.libretro.com/t/rpcs3-xemu-cemu-libretro-alhpa-core/49832)
 [model1](https://www.youtube.com/watch?v=iuNLkHDjty4)
