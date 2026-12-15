@@ -89,6 +89,7 @@
 [4do](https://www.3dum.net/wiki/4do-compatibility-list.htm)
 [rpcs3](https://rpcs3.net/compatibility)
 [shadps4](https://shadps4.net/compatibility/)
+[shadps4git](https://github.com/shadps4-compatibility/shadps4-game-compatibility/issues)
 [xemu](https://forums.libretro.com/t/rpcs3-xemu-cemu-libretro-alhpa-core/49832)
 [xeniacanary](https://github.com/xenia-canary/game-compatibility/issues)
 [model1](https://www.youtube.com/watch?v=iuNLkHDjty4)
