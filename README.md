@@ -36,6 +36,7 @@
 [gamespot](https://www.gamespot.com/)
 [kotaku](https://kotaku.com/)
 [polygon](https://www.polygon.com/)
+[dsogaming](https://www.dsogaming.com/)
 [worldometer](https://www.worldometers.info/population/)
 [steam](https://store.steampowered.com/)
 [engadget](https://www.engadget.com/)
