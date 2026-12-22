@@ -92,6 +92,7 @@
 [shadps4git](https://github.com/shadps4-compatibility/shadps4-game-compatibility/issues)
 [xemu](https://forums.libretro.com/t/rpcs3-xemu-cemu-libretro-alhpa-core/49832)
 [xeniacanary](https://github.com/xenia-canary/game-compatibility/issues)
+[xeniaedge](https://github.com/has207/xenia-edge/issues)
 [model1](https://www.youtube.com/watch?v=iuNLkHDjty4)
 [retrobios](https://abdess.github.io/retrobios/emulators/shadps4/)
 [romhacklpc](https://www.youtube.com/watch?v=k_iz4LKIkDQ)
