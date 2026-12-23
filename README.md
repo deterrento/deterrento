@@ -44,6 +44,7 @@
 [ars_technica](https://arstechnica.com/)
 [tomshardware](https://www.tomshardware.com/)
 [techpowerup](https://www.techpowerup.com/gpu-specs/geforce-rtx-5090.c4216)
+[notebookcheck](https://www.notebookcheck.net/Comparison-of-Laptop-Graphics-Cards.130.0.html)
 [gizmodo](https://gizmodo.uol.com.br/)
 [adrenaline](https://www.adrenaline.com.br/)
 [chromecast](https://clients5.google.com/cast/chromecast/home)
